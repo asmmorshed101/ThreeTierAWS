@@ -1,0 +1,45 @@
+sudo apt update 
+sudo apt install -y nodejs npm 
+sudo npm install -g pm2
+npm install
+pm2 start index.js
+pm2 save
+
+app instance
+
+sudo apt update 
+sudo apt install -y nodejs npm 
+sudo npm install -g pm2
+sudo apt install mysql-client-core-8.0 -y
+sudo npm install mysql-client
+sudo npm install -g pm2
+
+mysql -h dbendpoint -u admin -p
+
+create database usersaws;
+
+show databases;
+
+use usersaws;
+
+
+CREATE TABLE IF NOT EXISTS users(
+  id INT NOT NULL AUTO_INCREMENT, 
+  name VARCHAR(100),  
+  email VARCHAR(100), 
+  PRIMARY KEY(id)
+);
+
+INSERT INTO users (name, email) 
+VALUES 
+  ('Alice Smith', 'alice@example.com'),
+  ('Bob Johnson', 'bob@example.com'),
+  ('Charlie Brown', 'charlie@example.com');
+
+sudo chown ubuntu:ubuntu /home/ubuntu/package-lock.json
+
+sudo chown -R ubuntu:ubuntu /home/ubuntu/
+
+
+
+
